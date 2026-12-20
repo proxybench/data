@@ -1,0 +1,6 @@
+place,service,protected_successes,protected_n,out_of_box_successes,out_of_box_n,protected_p50_ms,data_version
+1,Firecrawl,60,60,120,120,5561.1,v2
+2,context.dev,60,60,120,120,6274.4,v2
+3,String,60,60,60,120,985.9,v2
+4,ZenRows,60,60,30,120,3730.4,v2
+5,ScraperAPI,30,63,59,90,7870.3,v2

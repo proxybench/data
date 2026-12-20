@@ -1,0 +1,17 @@
+vendor,mode,target_group,n,successes,p50_ms,single_mode,data_version
+Firecrawl,default,practice sandboxes,60,60,1483.2,false,v2
+Firecrawl,tuned,practice sandboxes,60,60,6181.4,false,v2
+Firecrawl,default,real documentation site,30,30,1883.6,false,v2
+Firecrawl,tuned,real documentation site,30,30,6157.8,false,v2
+context.dev,default,practice sandboxes,60,60,1188.9,true,v2
+context.dev,default,real documentation site,30,30,611.5,true,v2
+String,default,practice sandboxes,40,40,658.2,false,v2
+String,tuned,practice sandboxes,40,40,1169.5,false,v2
+String,default,real documentation site,20,20,797.5,false,v2
+String,tuned,real documentation site,20,20,1506.8,false,v2
+ZenRows,,practice sandboxes,0,0,,false,v2
+ZenRows,,real documentation site,0,0,,false,v2
+ScraperAPI,default,practice sandboxes,20,19,2560.3,false,v2
+ScraperAPI,tuned,practice sandboxes,12,12,15470.3,false,v2
+ScraperAPI,default,real documentation site,10,10,1840.8,false,v2
+ScraperAPI,tuned,real documentation site,6,6,26789.5,false,v2

@@ -1,0 +1,81 @@
+vendor,mode,page_type,level,n,successes,success_pct,ci95_low,ci95_high,p50_ms,status,outcome_success,outcome_js_not_rendered,outcome_vendor_declined,outcome_vendor_error,outcome_timeout,outcome_wrong_content,outcome_blocked,first_run_date,last_run_date,single_mode,data_version
+Firecrawl,default,static,L0,15,15,100.0,79.6,100.0,598.1,tested,15,0,0,0,0,0,0,2026-12-19,2026-12-19,false,v2
+Firecrawl,default,static,L1,15,15,100.0,79.6,100.0,606.5,tested,15,0,0,0,0,0,0,2026-12-19,2026-12-19,false,v2
+Firecrawl,default,static,L2,15,15,100.0,79.6,100.0,610.1,tested,15,0,0,0,0,0,0,2026-12-19,2026-12-19,false,v2
+Firecrawl,default,static,L3,15,15,100.0,79.6,100.0,605.8,tested,15,0,0,0,0,0,0,2026-12-19,2026-12-19,false,v2
+Firecrawl,default,js,L0,15,15,100.0,79.6,100.0,939.9,tested,15,0,0,0,0,0,0,2026-12-19,2026-12-19,false,v2
+Firecrawl,default,js,L1,15,15,100.0,79.6,100.0,952.7,tested,15,0,0,0,0,0,0,2026-12-19,2026-12-19,false,v2
+Firecrawl,default,js,L2,15,15,100.0,79.6,100.0,929.2,tested,15,0,0,0,0,0,0,2026-12-19,2026-12-19,false,v2
+Firecrawl,default,js,L3,15,15,100.0,79.6,100.0,958.0,tested,15,0,0,0,0,0,0,2026-12-19,2026-12-19,false,v2
+Firecrawl,tuned,static,L0,15,15,100.0,79.6,100.0,5547.5,tested,15,0,0,0,0,0,0,2026-12-19,2026-12-19,false,v2
+Firecrawl,tuned,static,L1,15,15,100.0,79.6,100.0,5582.0,tested,15,0,0,0,0,0,0,2026-12-19,2026-12-19,false,v2
+Firecrawl,tuned,static,L2,15,15,100.0,79.6,100.0,5580.2,tested,15,0,0,0,0,0,0,2026-12-19,2026-12-19,false,v2
+Firecrawl,tuned,static,L3,15,15,100.0,79.6,100.0,5570.1,tested,15,0,0,0,0,0,0,2026-12-19,2026-12-19,false,v2
+Firecrawl,tuned,js,L0,15,15,100.0,79.6,100.0,5534.3,tested,15,0,0,0,0,0,0,2026-12-19,2026-12-19,false,v2
+Firecrawl,tuned,js,L1,15,15,100.0,79.6,100.0,5542.0,tested,15,0,0,0,0,0,0,2026-12-19,2026-12-19,false,v2
+Firecrawl,tuned,js,L2,15,15,100.0,79.6,100.0,5562.3,tested,15,0,0,0,0,0,0,2026-12-19,2026-12-19,false,v2
+Firecrawl,tuned,js,L3,15,15,100.0,79.6,100.0,5536.8,tested,15,0,0,0,0,0,0,2026-12-19,2026-12-19,false,v2
+context.dev,default,static,L0,15,15,100.0,79.6,100.0,1543.0,tested,15,0,0,0,0,0,0,2026-12-19,2026-12-19,true,v2
+context.dev,default,static,L1,15,15,100.0,79.6,100.0,1483.0,tested,15,0,0,0,0,0,0,2026-12-19,2026-12-19,true,v2
+context.dev,default,static,L2,15,15,100.0,79.6,100.0,6100.1,tested,15,0,0,0,0,0,0,2026-12-19,2026-12-19,true,v2
+context.dev,default,static,L3,15,15,100.0,79.6,100.0,6381.3,tested,15,0,0,0,0,0,0,2026-12-19,2026-12-19,true,v2
+context.dev,default,js,L0,15,15,100.0,79.6,100.0,1712.0,tested,15,0,0,0,0,0,0,2026-12-19,2026-12-19,true,v2
+context.dev,default,js,L1,15,15,100.0,79.6,100.0,1525.8,tested,15,0,0,0,0,0,0,2026-12-19,2026-12-19,true,v2
+context.dev,default,js,L2,15,15,100.0,79.6,100.0,5952.8,tested,15,0,0,0,0,0,0,2026-12-19,2026-12-19,true,v2
+context.dev,default,js,L3,15,15,100.0,79.6,100.0,6813.6,tested,15,0,0,0,0,0,0,2026-12-19,2026-12-19,true,v2
+context.dev,tuned,static,L0,15,15,100.0,79.6,100.0,1543.0,tested,15,0,0,0,0,0,0,2026-12-19,2026-12-19,true,v2
+context.dev,tuned,static,L1,15,15,100.0,79.6,100.0,1483.0,tested,15,0,0,0,0,0,0,2026-12-19,2026-12-19,true,v2
+context.dev,tuned,static,L2,15,15,100.0,79.6,100.0,6100.1,tested,15,0,0,0,0,0,0,2026-12-19,2026-12-19,true,v2
+context.dev,tuned,static,L3,15,15,100.0,79.6,100.0,6381.3,tested,15,0,0,0,0,0,0,2026-12-19,2026-12-19,true,v2
+context.dev,tuned,js,L0,15,15,100.0,79.6,100.0,1712.0,tested,15,0,0,0,0,0,0,2026-12-19,2026-12-19,true,v2
+context.dev,tuned,js,L1,15,15,100.0,79.6,100.0,1525.8,tested,15,0,0,0,0,0,0,2026-12-19,2026-12-19,true,v2
+context.dev,tuned,js,L2,15,15,100.0,79.6,100.0,5952.8,tested,15,0,0,0,0,0,0,2026-12-19,2026-12-19,true,v2
+context.dev,tuned,js,L3,15,15,100.0,79.6,100.0,6813.6,tested,15,0,0,0,0,0,0,2026-12-19,2026-12-19,true,v2
+String,default,static,L0,15,15,100.0,79.6,100.0,514.8,tested,15,0,0,0,0,0,0,2026-12-19,2026-12-19,false,v2
+String,default,static,L1,15,15,100.0,79.6,100.0,516.3,tested,15,0,0,0,0,0,0,2026-12-19,2026-12-19,false,v2
+String,default,static,L2,15,15,100.0,79.6,100.0,515.6,tested,15,0,0,0,0,0,0,2026-12-19,2026-12-19,false,v2
+String,default,static,L3,15,15,100.0,79.6,100.0,524.3,tested,15,0,0,0,0,0,0,2026-12-19,2026-12-19,false,v2
+String,default,js,L0,15,0,0.0,0.0,20.4,,off,0,15,0,0,0,0,0,2026-12-19,2026-12-19,false,v2
+String,default,js,L1,15,0,0.0,0.0,20.4,,off,0,15,0,0,0,0,0,2026-12-19,2026-12-19,false,v2
+String,default,js,L2,15,0,0.0,0.0,20.4,,off,0,15,0,0,0,0,0,2026-12-19,2026-12-19,false,v2
+String,default,js,L3,15,0,0.0,0.0,20.4,,off,0,15,0,0,0,0,0,2026-12-19,2026-12-19,false,v2
+String,tuned,static,L0,0,0,,,,,not tested,0,0,0,0,0,0,0,,,false,v2
+String,tuned,static,L1,0,0,,,,,not tested,0,0,0,0,0,0,0,,,false,v2
+String,tuned,static,L2,15,15,100.0,79.6,100.0,940.8,tested,15,0,0,0,0,0,0,2026-12-19,2026-12-19,false,v2
+String,tuned,static,L3,15,15,100.0,79.6,100.0,985.5,tested,15,0,0,0,0,0,0,2026-12-19,2026-12-19,false,v2
+String,tuned,js,L0,0,0,,,,,not tested,0,0,0,0,0,0,0,,,false,v2
+String,tuned,js,L1,0,0,,,,,not tested,0,0,0,0,0,0,0,,,false,v2
+String,tuned,js,L2,15,15,100.0,79.6,100.0,973.0,tested,15,0,0,0,0,0,0,2026-12-19,2026-12-19,false,v2
+String,tuned,js,L3,15,15,100.0,79.6,100.0,1009.0,tested,15,0,0,0,0,0,0,2026-12-19,2026-12-19,false,v2
+ZenRows,default,static,L0,15,15,100.0,79.6,100.0,527.1,tested,15,0,0,0,0,0,0,2026-12-17,2026-12-19,false,v2
+ZenRows,default,static,L1,15,15,100.0,79.6,100.0,514.5,tested,15,0,0,0,0,0,0,2026-12-17,2026-12-19,false,v2
+ZenRows,default,static,L2,15,0,0.0,0.0,20.4,,declined,0,0,15,0,0,0,0,2026-12-17,2026-12-19,false,v2
+ZenRows,default,static,L3,15,0,0.0,0.0,20.4,,declined,0,0,15,0,0,0,0,2026-12-17,2026-12-19,false,v2
+ZenRows,default,js,L0,15,0,0.0,0.0,20.4,,off,0,15,0,0,0,0,0,2026-12-17,2026-12-19,false,v2
+ZenRows,default,js,L1,15,0,0.0,0.0,20.4,,off,0,15,0,0,0,0,0,2026-12-17,2026-12-19,false,v2
+ZenRows,default,js,L2,15,0,0.0,0.0,20.4,,declined,0,0,15,0,0,0,0,2026-12-17,2026-12-19,false,v2
+ZenRows,default,js,L3,15,0,0.0,0.0,20.4,,declined,0,0,15,0,0,0,0,2026-12-17,2026-12-19,false,v2
+ZenRows,tuned,static,L0,0,0,,,,,not tested,0,0,0,0,0,0,0,,,false,v2
+ZenRows,tuned,static,L1,0,0,,,,,not tested,0,0,0,0,0,0,0,,,false,v2
+ZenRows,tuned,static,L2,15,15,100.0,79.6,100.0,3673.2,tested,15,0,0,0,0,0,0,2026-12-17,2026-12-19,false,v2
+ZenRows,tuned,static,L3,15,15,100.0,79.6,100.0,9356.2,tested,15,0,0,0,0,0,0,2026-12-17,2026-12-19,false,v2
+ZenRows,tuned,js,L0,0,0,,,,,not tested,0,0,0,0,0,0,0,,,false,v2
+ZenRows,tuned,js,L1,0,0,,,,,not tested,0,0,0,0,0,0,0,,,false,v2
+ZenRows,tuned,js,L2,15,15,100.0,79.6,100.0,3717.6,tested,15,0,0,0,0,0,0,2026-12-17,2026-12-19,false,v2
+ZenRows,tuned,js,L3,15,15,100.0,79.6,100.0,3375.4,tested,15,0,0,0,0,0,0,2026-12-17,2026-12-19,false,v2
+ScraperAPI,default,static,L0,15,15,100.0,79.6,100.0,694.9,tested,15,0,0,0,0,0,0,2026-12-17,2026-12-19,false,v2
+ScraperAPI,default,static,L1,15,15,100.0,79.6,100.0,644.4,tested,15,0,0,0,0,0,0,2026-12-17,2026-12-19,false,v2
+ScraperAPI,default,static,L2,15,14,93.3,70.2,98.8,629.2,tested,14,0,0,1,0,0,0,2026-12-17,2026-12-19,false,v2
+ScraperAPI,default,static,L3,15,15,100.0,79.6,100.0,688.8,tested,15,0,0,0,0,0,0,2026-12-17,2026-12-19,false,v2
+ScraperAPI,default,js,L0,15,0,0.0,0.0,20.4,,off,0,15,0,0,0,0,0,2026-12-17,2026-12-19,false,v2
+ScraperAPI,default,js,L1,5,0,0.0,0.0,43.4,,off,0,5,0,0,0,0,0,2026-12-17,2026-12-17,false,v2
+ScraperAPI,default,js,L2,5,0,0.0,0.0,43.4,,off,0,5,0,0,0,0,0,2026-12-17,2026-12-17,false,v2
+ScraperAPI,default,js,L3,5,0,0.0,0.0,43.4,,off,0,5,0,0,0,0,0,2026-12-17,2026-12-17,false,v2
+ScraperAPI,tuned,static,L0,0,0,,,,,not tested,0,0,0,0,0,0,0,,,false,v2
+ScraperAPI,tuned,static,L1,0,0,,,,,not tested,0,0,0,0,0,0,0,,,false,v2
+ScraperAPI,tuned,static,L2,16,10,62.5,38.6,81.5,7755.4,tested,10,0,0,6,0,0,0,2026-12-17,2026-12-20,false,v2
+ScraperAPI,tuned,static,L3,16,10,62.5,38.6,81.5,7982.3,tested,10,0,0,6,0,0,0,2026-12-17,2026-12-20,false,v2
+ScraperAPI,tuned,js,L0,0,0,,,,,not tested,0,0,0,0,0,0,0,,,false,v2
+ScraperAPI,tuned,js,L1,0,0,,,,,not tested,0,0,0,0,0,0,0,,,false,v2
+ScraperAPI,tuned,js,L2,16,5,31.2,14.2,55.6,7044.8,tested,5,0,0,11,0,0,0,2026-12-17,2026-12-20,false,v2
+ScraperAPI,tuned,js,L3,15,5,33.3,15.2,58.3,8021.7,tested,5,0,0,10,0,0,0,2026-12-17,2026-12-19,false,v2

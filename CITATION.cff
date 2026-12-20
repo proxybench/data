@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "ProxyBench open data"
+type: dataset
+authors:
+  - name: "ProxyBench"
+url: "https://proxybench.net/"
+license: CC-BY-4.0
+date-released: "2026-12-20"
