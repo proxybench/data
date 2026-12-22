@@ -4,7 +4,7 @@ Data from independent tests of proxies and scraper APIs by ProxyBench. The prima
 
 | Dataset | Folder | Data as of | Method version | Study |
 |---|---|---|---|---|
-| Proxy Location Accuracy: Country Match | `data/country-match/` | 2026-11-27 | methodology 0.6.3 | [Country Match](https://proxybench.net/research/proxy-country-match/) |
+| Proxy Location Accuracy: Country Match | `data/country-match/` | 2026-12-22 | methodology 0.6.4 | [Country Match](https://proxybench.net/research/proxy-country-match/) |
 | Scraper API benchmark | `data/scraper-api-benchmark/` | 2026-12-20 | data version v2 | [Scraper API benchmark](https://proxybench.net/research/scraper-api-benchmark/) |
 
 All files are UTF-8, comma-separated, with one header row and LF line endings. An empty field means there is no value.
@@ -13,7 +13,7 @@ All files are UTF-8, comma-separated, with one header row and LF line endings. A
 
 For each exit address, the country reported by two databases (MaxMind GeoLite2-Country and IPinfo Lite) is compared with the country the provider was asked for. The files hold counts and shares only, no IP addresses.
 
-File: `data/country-match/proxy-country-match-2026-11-27.csv`. One row per provider, product type, claimed country and measurement node.
+File: `data/country-match/proxy-country-match-2026-12-22.csv`. One row per provider, product type, claimed country and measurement node. Files of earlier data dates stay in the same folder.
 
 | Column | Meaning |
 |---|---|
@@ -21,7 +21,7 @@ File: `data/country-match/proxy-country-match-2026-11-27.csv`. One row per provi
 | `product_type` | `residential`, `mobile` or `datacenter_rotating` |
 | `claimed_country` | Country requested from the provider, ISO 3166-1 alpha-2 |
 | `node` | Measurement node: `frankfurt`, `detroit` or `singapore` |
-| `access_type` | `paid_plan`, `pay_as_you_go` or `free_trial`, as on the provider card when the file was produced |
+| `access_type` | `paid_plan`, `pay_as_you_go`, `free_trial` or `credited_plan` (a regular plan credited to our account by the provider), as on the provider card when the file was produced |
 | `runs_in_window` | Number of runs in the window (up to the last 7) |
 | `first_run_date`, `last_run_date` | Dates (UTC) of the oldest and newest run in the window |
 | `addresses_total` | Addresses with a country in both databases, counted once per run and summed over the window |
@@ -124,7 +124,7 @@ The data is licensed under [Creative Commons Attribution 4.0 International (CC B
 
 How to cite:
 
-> ProxyBench (2026). Proxy Location Accuracy: Country Match. https://proxybench.net/research/proxy-country-match/, data as of 2026-11-27. CC BY 4.0.
+> ProxyBench (2026). Proxy Location Accuracy: Country Match. https://proxybench.net/research/proxy-country-match/, data as of 2026-12-22. CC BY 4.0.
 
 > ProxyBench (2026). Scraper API benchmark. https://proxybench.net/research/scraper-api-benchmark/, data as of 2026-12-20. CC BY 4.0.
 
